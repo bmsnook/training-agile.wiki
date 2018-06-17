@@ -10,4 +10,4 @@
 
 ## Weekend 3  
 [Class-05,-2018-06-22](https://github.com/bmsnook/training-agile/wiki/Class-05,-2018-06-22)  
-[Class-06,-2018-06-23](https://github.com/bmsnook/training-agile/wiki/Class-06,-2018-06-23)**?**  
+
